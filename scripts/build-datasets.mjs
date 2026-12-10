@@ -12,6 +12,7 @@
 //   node scripts/build-datasets.mjs                 # 抓取全部玩法
 //   node scripts/build-datasets.mjs ssq dlt hk_mark_six   # 只抓指定玩法
 //   GAMES=ssq,dlt node scripts/build-datasets.mjs   # 也可用环境变量指定
+//   node scripts/build-datasets.mjs --readme-only   # 不抓取，仅根据 manifest 刷新 README 表格
 //
 // 输出：
 //   datasets/<region>/<game>.zip
@@ -46,7 +47,7 @@ const GAMES = [
   { id: 'pls', region: 'china', country: '中国', nameZh: '排列三', nameEn: 'Pick 3', redCount: 3, blueCount: 0, redMax: 9, blueMax: 0, redMin: 0, positional: true, source: 'datachart.500.com', fetch: chinaGame },
   { id: 'plw', region: 'china', country: '中国', nameZh: '排列五', nameEn: 'Pick 5', redCount: 5, blueCount: 0, redMax: 9, blueMax: 0, redMin: 0, positional: true, source: 'datachart.500.com', fetch: chinaGame },
   { id: 'sd', region: 'china', country: '中国', nameZh: '福彩3D', nameEn: '3D', redCount: 3, blueCount: 0, redMax: 9, blueMax: 0, redMin: 0, positional: true, source: 'datachart.500.com', fetch: chinaGame },
-  { id: 'kl8', region: 'china', country: '中国', nameZh: '快乐8', nameEn: 'Happy 8', redCount: 20, blueCount: 0, redMax: 80, blueMax: 0, source: 'datachart.500.com', fetch: kl8Game },
+  { id: 'kl8', region: 'china', country: '中国', nameZh: '快乐8', nameEn: 'Happy 8', redCount: 20, blueCount: 0, redMax: 80, blueMax: 0, note: '无日期（源站仅提供近期数据）', source: 'datachart.500.com', fetch: kl8Game },
 
   // 美国
   { id: 'us_powerball', region: 'us', country: '美国', nameZh: '强力球', nameEn: 'Powerball', redCount: 5, blueCount: 1, redMax: 69, blueMax: 26, source: 'data.ny.gov (Socrata)', fetch: usPowerball },
@@ -615,6 +616,71 @@ function sha256(str) {
 }
 
 // ---------------------------------------------------------------------------
+// README 数据集表格生成（让期数 / 时间范围随 manifest 自动同步）
+// ---------------------------------------------------------------------------
+const README_TABLE_START = '<!-- DATASETS_TABLE_START -->';
+const README_TABLE_END = '<!-- DATASETS_TABLE_END -->';
+
+function datasetRuleLabel(rule) {
+  const redMin = rule.redMin ?? 1;
+  const blueMin = rule.blueMin ?? 1;
+  if ((rule.blueCount ?? 0) > 0) {
+    return `${rule.redCount} 主 + ${rule.blueCount} 辅（${redMin}–${rule.redMax} / ${blueMin}–${rule.blueMax}）`;
+  }
+  return `${rule.redCount} 主（${redMin}–${rule.redMax}）`;
+}
+
+function datasetTimeLabel(entry, note) {
+  const first = entry.firstDraw?.date;
+  const last = entry.lastDraw?.date;
+  if (first && last) return `${first} → ${last}`;
+  return note || '无日期';
+}
+
+function renderDatasetsTable(games, generatedAt) {
+  const lines = [
+    '| 玩法 | 地区 | 规则 | 期数 | 时间范围 | 下载 |',
+    '| --- | --- | --- | ---: | --- | --- |',
+  ];
+  for (const g of games.filter((x) => x.status === 'ok')) {
+    const def = GAMES.find((x) => x.id === g.id);
+    const name = g.name || {};
+    const nameCell = `**${name.zh ?? g.id} / ${name.en ?? g.id}**`;
+    const rule = g.rule ? datasetRuleLabel(g.rule) : '-';
+    const time = datasetTimeLabel(g, def?.note);
+    const zipPath = g.zip || `datasets/${g.region}/${g.id}.zip`;
+    lines.push(
+      `| ${nameCell} | ${g.country ?? ''} | ${rule} | ${g.count ?? '-'} | ${time} | [\`${g.id}.zip\`](${zipPath}) |`,
+    );
+  }
+  const date = String(generatedAt || '').slice(0, 10);
+  lines.push('');
+  lines.push(
+    `> 上表由脚本根据 \`datasets/manifest.json\` 自动生成（更新于 ${date}）；数据每日更新，随时回来下载最新版本即可。`,
+  );
+  return lines.join('\n');
+}
+
+async function updateReadme(games, generatedAt) {
+  const readmePath = path.join(ROOT, 'README.md');
+  if (!existsSync(readmePath)) return;
+  const content = await readFile(readmePath, 'utf8');
+  const start = content.indexOf(README_TABLE_START);
+  const end = content.indexOf(README_TABLE_END);
+  if (start < 0 || end < 0 || end < start) {
+    console.warn('⚠️  README.md 未找到数据集表格标记，跳过自动更新');
+    return;
+  }
+  const before = content.slice(0, start + README_TABLE_START.length);
+  const after = content.slice(end);
+  const next = `${before}\n${renderDatasetsTable(games, generatedAt)}\n${after}`;
+  if (next !== content) {
+    await writeFile(readmePath, next);
+    console.log('README：已同步数据集表格');
+  }
+}
+
+// ---------------------------------------------------------------------------
 // 主流程
 // ---------------------------------------------------------------------------
 function selectedGames() {
@@ -643,6 +709,18 @@ async function loadExistingManifest() {
 }
 
 async function main() {
+  // 仅根据现有 manifest.json 重新生成 README 表格，不抓取数据
+  if (process.argv.includes('--readme-only')) {
+    const manifestFile = path.join(OUT_DIR, 'manifest.json');
+    if (!existsSync(manifestFile)) {
+      console.warn('⚠️  未找到 datasets/manifest.json，跳过 README 更新');
+      return;
+    }
+    const parsed = JSON.parse(await readFile(manifestFile, 'utf8'));
+    await updateReadme(parsed.games || [], parsed.generatedAt);
+    return;
+  }
+
   const now = new Date().toISOString();
   const games = selectedGames();
   const existing = await loadExistingManifest();
@@ -740,6 +818,8 @@ async function main() {
     path.join(OUT_DIR, 'manifest.json'),
     JSON.stringify({ generatedAt, license: DATASET_LICENSE, games: gamesOut }, null, 2) + '\n',
   );
+
+  await updateReadme(gamesOut, generatedAt);
 
   const ok = gamesOut.filter((g) => g.status === 'ok');
   const total = ok.reduce((s, g) => s + g.count, 0);

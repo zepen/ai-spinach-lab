@@ -36,10 +36,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain datasets)" ]; then
-            git add datasets
+          # 脚本会同时刷新 datasets/（zip + manifest.json）和 README 的表格
+          if [ -n "$(git status --porcelain datasets README.md)" ]; then
+            git add datasets README.md
             git commit -m "chore(datasets): refresh $(date -u +%Y-%m-%d)"
             git push
           else
-            echo "No dataset changes."
+            echo "No dataset/README changes."
           fi
