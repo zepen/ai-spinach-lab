@@ -1,0 +1,32 @@
+{
+  "id": "ssq",
+  "region": "china",
+  "country": "中国",
+  "name": {
+    "zh": "双色球",
+    "en": "Double Color Ball"
+  },
+  "rule": {
+    "redCount": 6,
+    "blueCount": 1,
+    "redMax": 33,
+    "blueMax": 16
+  },
+  "format": {
+    "csv": "issue,date,red_1..red_N,blue_1..blue_M",
+    "json": "array of { draw, date, numbers:[...reds, ...blues] }",
+    "order": "ascending by date (oldest first)"
+  },
+  "count": 3538,
+  "firstDraw": {
+    "issue": "03001",
+    "date": "2003-02-23"
+  },
+  "lastDraw": {
+    "issue": "26141",
+    "date": "2026-12-08"
+  },
+  "source": "datachart.500.com",
+  "updatedAt": "2026-12-09T20:23:50.279Z",
+  "license": "数据来自公开开奖渠道，仅供学习、研究与技术娱乐使用，不构成任何投注建议。"
+}

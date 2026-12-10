@@ -1,0 +1,45 @@
+name: Update datasets
+
+# 定时抓取最新开奖数据并更新 datasets/ 下的 zip 包。
+# 这样仓库里的数据不会停留在某一天，解决“手动打包即过期”的问题。
+on:
+  schedule:
+    # 每天 UTC 02:00（北京时间 10:00）刷新一次
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-datasets
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Rebuild datasets
+        # 脚本零依赖，无需 npm install；个别源站不可达时会自动跳过；
+        # 已入库的数据不会被删除，仅在成功抓取时覆盖对应 zip。
+        run: node scripts/build-datasets.mjs
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain datasets)" ]; then
+            git add datasets
+            git commit -m "chore(datasets): refresh $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No dataset changes."
+          fi

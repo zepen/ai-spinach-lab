@@ -1,0 +1,519 @@
+{
+  "generatedAt": "2026-12-09T20:23:50.279Z",
+  "license": "数据来自公开开奖渠道，仅供学习、研究与技术娱乐使用，不构成任何投注建议。",
+  "games": [
+    {
+      "id": "ssq",
+      "region": "china",
+      "country": "中国",
+      "name": {
+        "zh": "双色球",
+        "en": "Double Color Ball"
+      },
+      "rule": {
+        "redCount": 6,
+        "blueCount": 1,
+        "redMax": 33,
+        "blueMax": 16
+      },
+      "count": 3538,
+      "firstDraw": {
+        "issue": "03001",
+        "date": "2003-02-23"
+      },
+      "lastDraw": {
+        "issue": "26141",
+        "date": "2026-12-08"
+      },
+      "zip": "datasets/china/ssq.zip",
+      "bytes": 78199,
+      "source": "datachart.500.com",
+      "status": "ok",
+      "dataHash": "edfc51cddd49dccd2ba36691bcc70f290feafbb62d3dd078718a03ad1537bdb3",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "dlt",
+      "region": "china",
+      "country": "中国",
+      "name": {
+        "zh": "大乐透",
+        "en": "Super Lotto"
+      },
+      "rule": {
+        "redCount": 5,
+        "blueCount": 2,
+        "redMax": 35,
+        "blueMax": 12
+      },
+      "count": 2959,
+      "firstDraw": {
+        "issue": "07001",
+        "date": "2007-05-30"
+      },
+      "lastDraw": {
+        "issue": "26141",
+        "date": "2026-12-09"
+      },
+      "zip": "datasets/china/dlt.zip",
+      "bytes": 65652,
+      "source": "datachart.500.com",
+      "status": "ok",
+      "dataHash": "710c384f1b1b96e03152368ef5ac80f8dca0af8861044a173b504e029aec8315",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "qlc",
+      "region": "china",
+      "country": "中国",
+      "name": {
+        "zh": "七乐彩",
+        "en": "Seven Star Color"
+      },
+      "rule": {
+        "redCount": 7,
+        "blueCount": 1,
+        "redMax": 30,
+        "blueMax": 30
+      },
+      "count": 3022,
+      "firstDraw": {
+        "issue": "07001",
+        "date": "2007-01-03"
+      },
+      "lastDraw": {
+        "issue": "26142",
+        "date": "2026-12-09"
+      },
+      "zip": "datasets/china/qlc.zip",
+      "bytes": 69830,
+      "source": "datachart.500.com",
+      "status": "ok",
+      "dataHash": "4fdcac245ca53b80b207afa4c1c91f62b9a6785adfe445b888d6ceb9381498f0",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "qxc",
+      "region": "china",
+      "country": "中国",
+      "name": {
+        "zh": "七星彩",
+        "en": "Seven Star"
+      },
+      "rule": {
+        "redCount": 6,
+        "blueCount": 1,
+        "redMax": 9,
+        "blueMax": 9,
+        "redMin": 0,
+        "blueMin": 0,
+        "positional": true
+      },
+      "count": 3105,
+      "firstDraw": {
+        "issue": "04101",
+        "date": "2004-05-21"
+      },
+      "lastDraw": {
+        "issue": "26141",
+        "date": "2026-12-08"
+      },
+      "zip": "datasets/china/qxc.zip",
+      "bytes": 62614,
+      "source": "datachart.500.com",
+      "status": "ok",
+      "dataHash": "86e4fdf79a775a395e5949aaf3de5494d17ff1ce5befa3b461ddeeeacadc7978",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "pls",
+      "region": "china",
+      "country": "中国",
+      "name": {
+        "zh": "排列三",
+        "en": "Pick 3"
+      },
+      "rule": {
+        "redCount": 3,
+        "blueCount": 0,
+        "redMax": 9,
+        "blueMax": 0,
+        "redMin": 0,
+        "positional": true
+      },
+      "count": 7804,
+      "firstDraw": {
+        "issue": "04001",
+        "date": "2004-11-14"
+      },
+      "lastDraw": {
+        "issue": "26329",
+        "date": "2026-12-09"
+      },
+      "zip": "datasets/china/pls.zip",
+      "bytes": 108437,
+      "source": "datachart.500.com",
+      "status": "ok",
+      "dataHash": "07fac62ca46c52c2b73bfec5904db77441fee26251cf2120ad94716a2065245f",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "plw",
+      "region": "china",
+      "country": "中国",
+      "name": {
+        "zh": "排列五",
+        "en": "Pick 5"
+      },
+      "rule": {
+        "redCount": 5,
+        "blueCount": 0,
+        "redMax": 9,
+        "blueMax": 0,
+        "redMin": 0,
+        "positional": true
+      },
+      "count": 7802,
+      "firstDraw": {
+        "issue": "04001",
+        "date": "2004-11-14"
+      },
+      "lastDraw": {
+        "issue": "26329",
+        "date": "2026-12-09"
+      },
+      "zip": "datasets/china/plw.zip",
+      "bytes": 130715,
+      "source": "datachart.500.com",
+      "status": "ok",
+      "dataHash": "2fc8e4d6bfad2c11a133babbae07b36c5e82f8d8e470cf103de548417775adc5",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "sd",
+      "region": "china",
+      "country": "中国",
+      "name": {
+        "zh": "福彩3D",
+        "en": "3D"
+      },
+      "rule": {
+        "redCount": 3,
+        "blueCount": 0,
+        "redMax": 9,
+        "blueMax": 0,
+        "redMin": 0,
+        "positional": true
+      },
+      "count": 7836,
+      "firstDraw": {
+        "issue": "2004001",
+        "date": "2004-10-18"
+      },
+      "lastDraw": {
+        "issue": "2026329",
+        "date": "2026-12-09"
+      },
+      "zip": "datasets/china/sd.zip",
+      "bytes": 109608,
+      "source": "datachart.500.com",
+      "status": "ok",
+      "dataHash": "a9a27e67175add95e5cfd5e5ca326e21c607bb765a1cc9b8274964df30c412d1",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "kl8",
+      "region": "china",
+      "country": "中国",
+      "name": {
+        "zh": "快乐8",
+        "en": "Happy 8"
+      },
+      "rule": {
+        "redCount": 20,
+        "blueCount": 0,
+        "redMax": 80,
+        "blueMax": 0
+      },
+      "count": 30,
+      "firstDraw": {
+        "issue": "2026300",
+        "date": ""
+      },
+      "lastDraw": {
+        "issue": "2026329",
+        "date": ""
+      },
+      "zip": "datasets/china/kl8.zip",
+      "bytes": 2295,
+      "source": "datachart.500.com",
+      "status": "ok",
+      "dataHash": "9c0cacdf6ea4af159d01466fed7033ec77ad8c0a9871993dfd62c30a94130d11",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "us_powerball",
+      "region": "us",
+      "country": "美国",
+      "name": {
+        "zh": "强力球",
+        "en": "Powerball"
+      },
+      "rule": {
+        "redCount": 5,
+        "blueCount": 1,
+        "redMax": 69,
+        "blueMax": 26
+      },
+      "count": 1443,
+      "firstDraw": {
+        "issue": "1",
+        "date": "2015-10-07"
+      },
+      "lastDraw": {
+        "issue": "1443",
+        "date": "2026-12-07"
+      },
+      "zip": "datasets/us/us_powerball.zip",
+      "bytes": 34247,
+      "source": "data.ny.gov (Socrata)",
+      "status": "ok",
+      "dataHash": "94f6aad70c958bc819666f1d81c3bad0fb0e65bd6ba3e023e9766297e01369ae",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "hk_mark_six",
+      "region": "hk",
+      "country": "香港",
+      "name": {
+        "zh": "香港六合彩",
+        "en": "Mark Six"
+      },
+      "rule": {
+        "redCount": 6,
+        "blueCount": 1,
+        "redMax": 49,
+        "blueMax": 49
+      },
+      "count": 3458,
+      "firstDraw": {
+        "issue": "02001",
+        "date": "2002-01-03"
+      },
+      "lastDraw": {
+        "issue": "26129",
+        "date": "2026-12-08"
+      },
+      "zip": "datasets/hk/hk_mark_six.zip",
+      "bytes": 83101,
+      "source": "wuweicb3.com",
+      "status": "ok",
+      "dataHash": "b9fcddcbc94ca060812bce754e89b58491072354ae61a674ecd07e1caaa3e934",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "uk_euromillions",
+      "region": "uk",
+      "country": "英国",
+      "name": {
+        "zh": "欧洲百万",
+        "en": "EuroMillions"
+      },
+      "rule": {
+        "redCount": 5,
+        "blueCount": 2,
+        "redMax": 50,
+        "blueMax": 12
+      },
+      "count": 1200,
+      "firstDraw": {
+        "issue": "806",
+        "date": "2015-06-12"
+      },
+      "lastDraw": {
+        "issue": "2005",
+        "date": "2026-12-08"
+      },
+      "zip": "datasets/uk/uk_euromillions.zip",
+      "bytes": 28399,
+      "source": "lottolyzer.com",
+      "status": "ok",
+      "dataHash": "dd41121d5f9afe44829e7bb8355e73e0e1bcf7cd9f835e51c4019c3e4e6cef1d",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "jp_loto7",
+      "region": "jp",
+      "country": "日本",
+      "name": {
+        "zh": "乐透7",
+        "en": "Loto 7"
+      },
+      "rule": {
+        "redCount": 7,
+        "blueCount": 2,
+        "redMax": 37,
+        "blueMax": 37
+      },
+      "count": 706,
+      "firstDraw": {
+        "issue": "1",
+        "date": "2013-04-05"
+      },
+      "lastDraw": {
+        "issue": "706",
+        "date": "2026-12-04"
+      },
+      "zip": "datasets/jp/jp_loto7.zip",
+      "bytes": 19926,
+      "source": "lottolyzer.com",
+      "status": "ok",
+      "dataHash": "ecd8da5c950faf0629cbe2af4a17e2c714c5b8d84c49898795e966e6f421e7ef",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "au_powerball",
+      "region": "au",
+      "country": "澳大利亚",
+      "name": {
+        "zh": "强力球",
+        "en": "Powerball"
+      },
+      "rule": {
+        "redCount": 7,
+        "blueCount": 1,
+        "redMax": 35,
+        "blueMax": 20
+      },
+      "count": 451,
+      "firstDraw": {
+        "issue": "1144",
+        "date": "2018-04-19"
+      },
+      "lastDraw": {
+        "issue": "1594",
+        "date": "2026-12-03"
+      },
+      "zip": "datasets/au/au_powerball.zip",
+      "bytes": 11936,
+      "source": "lottolyzer.com",
+      "status": "ok",
+      "dataHash": "ede1e005d68b41d4aee3e4c50cd2515bda07ded4bd1909de4e01911f6080ecf3",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "sg_toto",
+      "region": "sg",
+      "country": "新加坡",
+      "name": {
+        "zh": "多多",
+        "en": "TOTO"
+      },
+      "rule": {
+        "redCount": 6,
+        "blueCount": 1,
+        "redMax": 49,
+        "blueMax": 49
+      },
+      "count": 1200,
+      "firstDraw": {
+        "issue": "3042",
+        "date": "2015-03-23"
+      },
+      "lastDraw": {
+        "issue": "4241",
+        "date": "2026-12-07"
+      },
+      "zip": "datasets/sg/sg_toto.zip",
+      "bytes": 29338,
+      "source": "lottolyzer.com",
+      "status": "ok",
+      "dataHash": "be9ae0c5f2b246080fb231b3c7abdf39fd0116682264314807bdd820cf607e2c",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "tw_super_lotto",
+      "region": "tw",
+      "country": "台湾",
+      "name": {
+        "zh": "威力彩",
+        "en": "Super Lotto"
+      },
+      "rule": {
+        "redCount": 6,
+        "blueCount": 1,
+        "redMax": 38,
+        "blueMax": 8
+      },
+      "count": 1200,
+      "firstDraw": {
+        "issue": "104000041",
+        "date": "2015-05-21"
+      },
+      "lastDraw": {
+        "issue": "115000098",
+        "date": "2026-12-07"
+      },
+      "zip": "datasets/tw/tw_super_lotto.zip",
+      "bytes": 27409,
+      "source": "lottolyzer.com",
+      "status": "ok",
+      "dataHash": "699ab63e8e57b3e5206804c747445f34a766ab5a1285273bf2f55d40f1e7ebbb",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "tw_lotto_649",
+      "region": "tw",
+      "country": "台湾",
+      "name": {
+        "zh": "大乐透",
+        "en": "Lotto 649"
+      },
+      "rule": {
+        "redCount": 6,
+        "blueCount": 1,
+        "redMax": 49,
+        "blueMax": 49
+      },
+      "count": 1200,
+      "firstDraw": {
+        "issue": "105000044",
+        "date": "2016-05-10"
+      },
+      "lastDraw": {
+        "issue": "115000112",
+        "date": "2026-12-08"
+      },
+      "zip": "datasets/tw/tw_lotto_649.zip",
+      "bytes": 29990,
+      "source": "lottolyzer.com",
+      "status": "ok",
+      "dataHash": "f2dde9c541ba6b29e387e1b3070175dc0714ce36259fcdcd9ec9c00a73a563ed",
+      "updatedAt": "2026-12-09T20:23:50.279Z"
+    },
+    {
+      "id": "br_mega_sena",
+      "region": "br",
+      "country": "巴西",
+      "name": {
+        "zh": "Mega-Sena",
+        "en": "Mega-Sena"
+      },
+      "source": "servicebus2.caixa.gov.br",
+      "status": "unavailable",
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "id": "ru_gosloto_645",
+      "region": "ru",
+      "country": "俄罗斯",
+      "name": {
+        "zh": "Gosloto 6/45",
+        "en": "Gosloto 6/45"
+      },
+      "source": "data.stoloto.ru",
+      "status": "unavailable",
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ai-spinach-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Spinach Lab 项目介绍与公开历史开奖数据集",
+  "type": "module",
+  "scripts": {
+    "datasets": "node scripts/build-datasets.mjs",
+    "datasets:update": "node scripts/build-datasets.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
