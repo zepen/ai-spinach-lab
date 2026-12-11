@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:23:50.279Z",
+  "generatedAt": "2026-12-10T14:32:21.628Z",
   "license": "数据来自公开开奖渠道，仅供学习、研究与技术娱乐使用，不构成任何投注建议。",
   "games": [
     {
@@ -16,21 +16,21 @@
         "redMax": 33,
         "blueMax": 16
       },
-      "count": 3538,
+      "count": 3539,
       "firstDraw": {
         "issue": "03001",
         "date": "2003-02-23"
       },
       "lastDraw": {
-        "issue": "26141",
-        "date": "2026-12-08"
+        "issue": "26142",
+        "date": "2026-12-10"
       },
       "zip": "datasets/china/ssq.zip",
-      "bytes": 78199,
+      "bytes": 78221,
       "source": "datachart.500.com",
       "status": "ok",
-      "dataHash": "edfc51cddd49dccd2ba36691bcc70f290feafbb62d3dd078718a03ad1537bdb3",
-      "updatedAt": "2026-12-09T20:23:50.279Z"
+      "dataHash": "fc559adcf30b8fe354af33d559ec87976021f55c39d52b221c9989254068c59b",
+      "updatedAt": "2026-12-10T14:32:21.628Z"
     },
     {
       "id": "dlt",
@@ -141,21 +141,21 @@
         "redMin": 0,
         "positional": true
       },
-      "count": 7804,
+      "count": 7805,
       "firstDraw": {
         "issue": "04001",
         "date": "2004-11-14"
       },
       "lastDraw": {
-        "issue": "26329",
-        "date": "2026-12-09"
+        "issue": "26330",
+        "date": "2026-12-10"
       },
       "zip": "datasets/china/pls.zip",
-      "bytes": 108437,
+      "bytes": 108452,
       "source": "datachart.500.com",
       "status": "ok",
-      "dataHash": "07fac62ca46c52c2b73bfec5904db77441fee26251cf2120ad94716a2065245f",
-      "updatedAt": "2026-12-09T20:23:50.279Z"
+      "dataHash": "f8d569c00682bccbc9fd9f319887a9161be6f8132d1ab72a97502418736e9739",
+      "updatedAt": "2026-12-10T14:32:21.628Z"
     },
     {
       "id": "plw",
@@ -173,21 +173,21 @@
         "redMin": 0,
         "positional": true
       },
-      "count": 7802,
+      "count": 7803,
       "firstDraw": {
         "issue": "04001",
         "date": "2004-11-14"
       },
       "lastDraw": {
-        "issue": "26329",
-        "date": "2026-12-09"
+        "issue": "26330",
+        "date": "2026-12-10"
       },
       "zip": "datasets/china/plw.zip",
-      "bytes": 130715,
+      "bytes": 130734,
       "source": "datachart.500.com",
       "status": "ok",
-      "dataHash": "2fc8e4d6bfad2c11a133babbae07b36c5e82f8d8e470cf103de548417775adc5",
-      "updatedAt": "2026-12-09T20:23:50.279Z"
+      "dataHash": "26fd6add7dbdc8ad3f9d43503793f4cbd3481eac2968219781176a0ea3e9d8ee",
+      "updatedAt": "2026-12-10T14:32:21.628Z"
     },
     {
       "id": "sd",
@@ -205,21 +205,21 @@
         "redMin": 0,
         "positional": true
       },
-      "count": 7836,
+      "count": 7837,
       "firstDraw": {
         "issue": "2004001",
         "date": "2004-10-18"
       },
       "lastDraw": {
-        "issue": "2026329",
-        "date": "2026-12-09"
+        "issue": "2026330",
+        "date": "2026-12-10"
       },
       "zip": "datasets/china/sd.zip",
-      "bytes": 109608,
+      "bytes": 109626,
       "source": "datachart.500.com",
       "status": "ok",
-      "dataHash": "a9a27e67175add95e5cfd5e5ca326e21c607bb765a1cc9b8274964df30c412d1",
-      "updatedAt": "2026-12-09T20:23:50.279Z"
+      "dataHash": "613ac42392910952a75fc2cd4ec4685516d200d55c6937967fee73645e319040",
+      "updatedAt": "2026-12-10T14:32:21.628Z"
     },
     {
       "id": "kl8",
@@ -237,19 +237,19 @@
       },
       "count": 30,
       "firstDraw": {
-        "issue": "2026300",
+        "issue": "2026301",
         "date": ""
       },
       "lastDraw": {
-        "issue": "2026329",
+        "issue": "2026330",
         "date": ""
       },
       "zip": "datasets/china/kl8.zip",
-      "bytes": 2295,
+      "bytes": 2304,
       "source": "datachart.500.com",
       "status": "ok",
-      "dataHash": "9c0cacdf6ea4af159d01466fed7033ec77ad8c0a9871993dfd62c30a94130d11",
-      "updatedAt": "2026-12-09T20:23:50.279Z"
+      "dataHash": "f27ec71dc2ed3f27f5fc90693ce64069e028d23990f811cb5ab52a4f5017841b",
+      "updatedAt": "2026-12-10T14:32:21.628Z"
     },
     {
       "id": "us_powerball",
@@ -265,21 +265,21 @@
         "redMax": 69,
         "blueMax": 26
       },
-      "count": 1443,
+      "count": 1444,
       "firstDraw": {
         "issue": "1",
         "date": "2015-10-07"
       },
       "lastDraw": {
-        "issue": "1443",
-        "date": "2026-12-07"
+        "issue": "1444",
+        "date": "2026-12-09"
       },
       "zip": "datasets/us/us_powerball.zip",
-      "bytes": 34247,
+      "bytes": 34269,
       "source": "data.ny.gov (Socrata)",
       "status": "ok",
-      "dataHash": "94f6aad70c958bc819666f1d81c3bad0fb0e65bd6ba3e023e9766297e01369ae",
-      "updatedAt": "2026-12-09T20:23:50.279Z"
+      "dataHash": "0117c193c0351d5522052e385cd838553a66ae7d03c027c90606a07db16548b9",
+      "updatedAt": "2026-12-10T14:32:21.628Z"
     },
     {
       "id": "hk_mark_six",
@@ -295,21 +295,21 @@
         "redMax": 49,
         "blueMax": 49
       },
-      "count": 3458,
+      "count": 3459,
       "firstDraw": {
         "issue": "02001",
         "date": "2002-01-03"
       },
       "lastDraw": {
-        "issue": "26129",
-        "date": "2026-12-08"
+        "issue": "26130",
+        "date": "2026-12-10"
       },
       "zip": "datasets/hk/hk_mark_six.zip",
-      "bytes": 83101,
+      "bytes": 83124,
       "source": "wuweicb3.com",
       "status": "ok",
-      "dataHash": "b9fcddcbc94ca060812bce754e89b58491072354ae61a674ecd07e1caaa3e934",
-      "updatedAt": "2026-12-09T20:23:50.279Z"
+      "dataHash": "1434b6ac75338db47ea3db6b7efeb4bfd8185d42ca56890de6c8c631dae478ab",
+      "updatedAt": "2026-12-10T14:32:21.628Z"
     },
     {
       "id": "uk_euromillions",
@@ -385,21 +385,21 @@
         "redMax": 35,
         "blueMax": 20
       },
-      "count": 451,
+      "count": 452,
       "firstDraw": {
         "issue": "1144",
         "date": "2018-04-19"
       },
       "lastDraw": {
-        "issue": "1594",
-        "date": "2026-12-03"
+        "issue": "1595",
+        "date": "2026-12-10"
       },
       "zip": "datasets/au/au_powerball.zip",
-      "bytes": 11936,
+      "bytes": 11958,
       "source": "lottolyzer.com",
       "status": "ok",
-      "dataHash": "ede1e005d68b41d4aee3e4c50cd2515bda07ded4bd1909de4e01911f6080ecf3",
-      "updatedAt": "2026-12-09T20:23:50.279Z"
+      "dataHash": "86282622982f18bfe2535ca21d1dfd427f9975c48b7fd694a922e97d4178f960",
+      "updatedAt": "2026-12-10T14:32:21.628Z"
     },
     {
       "id": "sg_toto",
@@ -417,19 +417,19 @@
       },
       "count": 1200,
       "firstDraw": {
-        "issue": "3042",
-        "date": "2015-03-23"
+        "issue": "3043",
+        "date": "2015-03-26"
       },
       "lastDraw": {
-        "issue": "4241",
-        "date": "2026-12-07"
+        "issue": "4242",
+        "date": "2026-12-10"
       },
       "zip": "datasets/sg/sg_toto.zip",
-      "bytes": 29338,
+      "bytes": 29341,
       "source": "lottolyzer.com",
       "status": "ok",
-      "dataHash": "be9ae0c5f2b246080fb231b3c7abdf39fd0116682264314807bdd820cf607e2c",
-      "updatedAt": "2026-12-09T20:23:50.279Z"
+      "dataHash": "f7edcd25d5c0e254c2b98271ee9b591480dc233458b19f7c85c51388f1c8ea13",
+      "updatedAt": "2026-12-10T14:32:21.628Z"
     },
     {
       "id": "tw_super_lotto",
@@ -447,19 +447,19 @@
       },
       "count": 1200,
       "firstDraw": {
-        "issue": "104000041",
-        "date": "2015-05-21"
+        "issue": "104000042",
+        "date": "2015-05-25"
       },
       "lastDraw": {
-        "issue": "115000098",
-        "date": "2026-12-07"
+        "issue": "115000099",
+        "date": "2026-12-10"
       },
       "zip": "datasets/tw/tw_super_lotto.zip",
-      "bytes": 27409,
+      "bytes": 27414,
       "source": "lottolyzer.com",
       "status": "ok",
-      "dataHash": "699ab63e8e57b3e5206804c747445f34a766ab5a1285273bf2f55d40f1e7ebbb",
-      "updatedAt": "2026-12-09T20:23:50.279Z"
+      "dataHash": "8f970c38a001761c1f5399e23146956fc2b3c00caeedb4db64628e9f18edd53b",
+      "updatedAt": "2026-12-10T14:32:21.628Z"
     },
     {
       "id": "tw_lotto_649",
