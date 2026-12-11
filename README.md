@@ -50,22 +50,22 @@
 | --- | --- | --- | ---: | --- | --- |
 | **双色球 / Double Color Ball** | 中国 | 6 主 + 1 辅（1–33 / 1–16） | 3539 | 2003-02-23 → 2026-12-10 | [`ssq.zip`](datasets/china/ssq.zip) |
 | **大乐透 / Super Lotto** | 中国 | 5 主 + 2 辅（1–35 / 1–12） | 2959 | 2007-05-30 → 2026-12-09 | [`dlt.zip`](datasets/china/dlt.zip) |
-| **七乐彩 / Seven Star Color** | 中国 | 7 主 + 1 辅（1–30 / 1–30） | 3022 | 2007-01-03 → 2026-12-09 | [`qlc.zip`](datasets/china/qlc.zip) |
+| **七乐彩 / Seven Star Color** | 中国 | 7 主 + 1 辅（1–30 / 1–30） | 3023 | 2007-01-03 → 2026-12-11 | [`qlc.zip`](datasets/china/qlc.zip) |
 | **七星彩 / Seven Star** | 中国 | 6 主 + 1 辅（0–9 / 0–9） | 3105 | 2004-05-21 → 2026-12-08 | [`qxc.zip`](datasets/china/qxc.zip) |
-| **排列三 / Pick 3** | 中国 | 3 主（0–9） | 7805 | 2004-11-14 → 2026-12-10 | [`pls.zip`](datasets/china/pls.zip) |
-| **排列五 / Pick 5** | 中国 | 5 主（0–9） | 7803 | 2004-11-14 → 2026-12-10 | [`plw.zip`](datasets/china/plw.zip) |
-| **福彩3D / 3D** | 中国 | 3 主（0–9） | 7837 | 2004-10-18 → 2026-12-10 | [`sd.zip`](datasets/china/sd.zip) |
+| **排列三 / Pick 3** | 中国 | 3 主（0–9） | 7806 | 2004-11-14 → 2026-12-11 | [`pls.zip`](datasets/china/pls.zip) |
+| **排列五 / Pick 5** | 中国 | 5 主（0–9） | 7804 | 2004-11-14 → 2026-12-11 | [`plw.zip`](datasets/china/plw.zip) |
+| **福彩3D / 3D** | 中国 | 3 主（0–9） | 7838 | 2004-10-18 → 2026-12-11 | [`sd.zip`](datasets/china/sd.zip) |
 | **快乐8 / Happy 8** | 中国 | 20 主（1–80） | 30 | 无日期（源站仅提供近期数据） | [`kl8.zip`](datasets/china/kl8.zip) |
 | **强力球 / Powerball** | 美国 | 5 主 + 1 辅（1–69 / 1–26） | 1444 | 2015-10-07 → 2026-12-09 | [`us_powerball.zip`](datasets/us/us_powerball.zip) |
 | **香港六合彩 / Mark Six** | 香港 | 6 主 + 1 辅（1–49 / 1–49） | 3459 | 2002-01-03 → 2026-12-10 | [`hk_mark_six.zip`](datasets/hk/hk_mark_six.zip) |
 | **欧洲百万 / EuroMillions** | 英国 | 5 主 + 2 辅（1–50 / 1–12） | 1200 | 2015-06-12 → 2026-12-08 | [`uk_euromillions.zip`](datasets/uk/uk_euromillions.zip) |
-| **乐透7 / Loto 7** | 日本 | 7 主 + 2 辅（1–37 / 1–37） | 706 | 2013-04-05 → 2026-12-04 | [`jp_loto7.zip`](datasets/jp/jp_loto7.zip) |
+| **乐透7 / Loto 7** | 日本 | 7 主 + 2 辅（1–37 / 1–37） | 707 | 2013-04-05 → 2026-12-11 | [`jp_loto7.zip`](datasets/jp/jp_loto7.zip) |
 | **强力球 / Powerball** | 澳大利亚 | 7 主 + 1 辅（1–35 / 1–20） | 452 | 2018-04-19 → 2026-12-10 | [`au_powerball.zip`](datasets/au/au_powerball.zip) |
 | **多多 / TOTO** | 新加坡 | 6 主 + 1 辅（1–49 / 1–49） | 1200 | 2015-03-26 → 2026-12-10 | [`sg_toto.zip`](datasets/sg/sg_toto.zip) |
 | **威力彩 / Super Lotto** | 台湾 | 6 主 + 1 辅（1–38 / 1–8） | 1200 | 2015-05-25 → 2026-12-10 | [`tw_super_lotto.zip`](datasets/tw/tw_super_lotto.zip) |
-| **大乐透 / Lotto 649** | 台湾 | 6 主 + 1 辅（1–49 / 1–49） | 1200 | 2016-05-10 → 2026-12-08 | [`tw_lotto_649.zip`](datasets/tw/tw_lotto_649.zip) |
+| **大乐透 / Lotto 649** | 台湾 | 6 主 + 1 辅（1–49 / 1–49） | 1200 | 2016-05-13 → 2026-12-11 | [`tw_lotto_649.zip`](datasets/tw/tw_lotto_649.zip) |
 
-> 上表由脚本根据 `datasets/manifest.json` 自动生成（更新于 2026-12-10）；数据每日更新，随时回来下载最新版本即可。
+> 上表由脚本根据 `datasets/manifest.json` 自动生成（更新于 2026-12-11）；数据每日更新，随时回来下载最新版本即可。
 <!-- DATASETS_TABLE_END -->
 
 ### 下载并上传到网站训练
