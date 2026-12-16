@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:59:30.073Z",
+  "generatedAt": "2026-12-16T12:59:36.184Z",
   "license": "数据来自公开开奖渠道，仅供学习、研究与技术娱乐使用，不构成任何投注建议。",
   "games": [
     {
@@ -327,19 +327,19 @@
       },
       "count": 1200,
       "firstDraw": {
-        "issue": "807",
-        "date": "2015-06-16"
+        "issue": "808",
+        "date": "2015-06-19"
       },
       "lastDraw": {
-        "issue": "2006",
-        "date": "2026-12-11"
+        "issue": "2007",
+        "date": "2026-12-15"
       },
       "zip": "datasets/uk/uk_euromillions.zip",
-      "bytes": 28404,
+      "bytes": 28417,
       "source": "lottolyzer.com",
       "status": "ok",
-      "dataHash": "39bbc100e0800f6f9a5df028afb5d71920e92f4b12f6c36f40cf5ed824b660e6",
-      "updatedAt": "2026-12-12T16:16:49.353Z"
+      "dataHash": "ced05eb1068b5cf71f6a97ba2faa968c06765b3ffb1264ce38813d70b79dd8df",
+      "updatedAt": "2026-12-16T12:59:36.184Z"
     },
     {
       "id": "jp_loto7",

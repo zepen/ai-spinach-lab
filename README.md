@@ -58,14 +58,14 @@
 | **快乐8 / Happy 8** | 中国 | 20 主（1–80） | 30 | 无日期（源站仅提供近期数据） | [`kl8.zip`](datasets/china/kl8.zip) |
 | **强力球 / Powerball** | 美国 | 5 主 + 1 辅（1–69 / 1–26） | 1446 | 2015-10-07 → 2026-12-14 | [`us_powerball.zip`](datasets/us/us_powerball.zip) |
 | **香港六合彩 / Mark Six** | 香港 | 6 主 + 1 辅（1–49 / 1–49） | 3461 | 2002-01-03 → 2026-12-15 | [`hk_mark_six.zip`](datasets/hk/hk_mark_six.zip) |
-| **欧洲百万 / EuroMillions** | 英国 | 5 主 + 2 辅（1–50 / 1–12） | 1200 | 2015-06-16 → 2026-12-11 | [`uk_euromillions.zip`](datasets/uk/uk_euromillions.zip) |
+| **欧洲百万 / EuroMillions** | 英国 | 5 主 + 2 辅（1–50 / 1–12） | 1200 | 2015-06-19 → 2026-12-15 | [`uk_euromillions.zip`](datasets/uk/uk_euromillions.zip) |
 | **乐透7 / Loto 7** | 日本 | 7 主 + 2 辅（1–37 / 1–37） | 707 | 2013-04-05 → 2026-12-11 | [`jp_loto7.zip`](datasets/jp/jp_loto7.zip) |
 | **强力球 / Powerball** | 澳大利亚 | 7 主 + 1 辅（1–35 / 1–20） | 452 | 2018-04-19 → 2026-12-10 | [`au_powerball.zip`](datasets/au/au_powerball.zip) |
 | **多多 / TOTO** | 新加坡 | 6 主 + 1 辅（1–49 / 1–49） | 1200 | 2015-03-30 → 2026-12-14 | [`sg_toto.zip`](datasets/sg/sg_toto.zip) |
 | **威力彩 / Super Lotto** | 台湾 | 6 主 + 1 辅（1–38 / 1–8） | 1200 | 2015-05-28 → 2026-12-14 | [`tw_super_lotto.zip`](datasets/tw/tw_super_lotto.zip) |
 | **大乐透 / Lotto 649** | 台湾 | 6 主 + 1 辅（1–49 / 1–49） | 1200 | 2016-05-17 → 2026-12-15 | [`tw_lotto_649.zip`](datasets/tw/tw_lotto_649.zip) |
 
-> 上表由脚本根据 `datasets/manifest.json` 自动生成（更新于 2026-12-15）；数据每日更新，随时回来下载最新版本即可。
+> 上表由脚本根据 `datasets/manifest.json` 自动生成（更新于 2026-12-16）；数据每日更新，随时回来下载最新版本即可。
 <!-- DATASETS_TABLE_END -->
 
 ### 下载并上传到网站训练
