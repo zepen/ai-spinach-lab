@@ -49,12 +49,12 @@
 | 玩法 | 地区 | 规则 | 期数 | 时间范围 | 下载 |
 | --- | --- | --- | ---: | --- | --- |
 | **双色球 / Double Color Ball** | 中国 | 6 主 + 1 辅（1–33 / 1–16） | 3541 | 2003-02-23 → 2026-12-15 | [`ssq.zip`](datasets/china/ssq.zip) |
-| **大乐透 / Super Lotto** | 中国 | 5 主 + 2 辅（1–35 / 1–12） | 2961 | 2007-05-30 → 2026-12-14 | [`dlt.zip`](datasets/china/dlt.zip) |
-| **七乐彩 / Seven Star Color** | 中国 | 7 主 + 1 辅（1–30 / 1–30） | 3024 | 2007-01-03 → 2026-12-14 | [`qlc.zip`](datasets/china/qlc.zip) |
+| **大乐透 / Super Lotto** | 中国 | 5 主 + 2 辅（1–35 / 1–12） | 2962 | 2007-05-30 → 2026-12-16 | [`dlt.zip`](datasets/china/dlt.zip) |
+| **七乐彩 / Seven Star Color** | 中国 | 7 主 + 1 辅（1–30 / 1–30） | 3025 | 2007-01-03 → 2026-12-16 | [`qlc.zip`](datasets/china/qlc.zip) |
 | **七星彩 / Seven Star** | 中国 | 6 主 + 1 辅（0–9 / 0–9） | 3106 | 2004-05-21 → 2026-12-13 | [`qxc.zip`](datasets/china/qxc.zip) |
-| **排列三 / Pick 3** | 中国 | 3 主（0–9） | 7810 | 2004-11-14 → 2026-12-15 | [`pls.zip`](datasets/china/pls.zip) |
-| **排列五 / Pick 5** | 中国 | 5 主（0–9） | 7808 | 2004-11-14 → 2026-12-15 | [`plw.zip`](datasets/china/plw.zip) |
-| **福彩3D / 3D** | 中国 | 3 主（0–9） | 7842 | 2004-10-18 → 2026-12-15 | [`sd.zip`](datasets/china/sd.zip) |
+| **排列三 / Pick 3** | 中国 | 3 主（0–9） | 7811 | 2004-11-14 → 2026-12-16 | [`pls.zip`](datasets/china/pls.zip) |
+| **排列五 / Pick 5** | 中国 | 5 主（0–9） | 7809 | 2004-11-14 → 2026-12-16 | [`plw.zip`](datasets/china/plw.zip) |
+| **福彩3D / 3D** | 中国 | 3 主（0–9） | 7843 | 2004-10-18 → 2026-12-16 | [`sd.zip`](datasets/china/sd.zip) |
 | **快乐8 / Happy 8** | 中国 | 20 主（1–80） | 30 | 无日期（源站仅提供近期数据） | [`kl8.zip`](datasets/china/kl8.zip) |
 | **强力球 / Powerball** | 美国 | 5 主 + 1 辅（1–69 / 1–26） | 1446 | 2015-10-07 → 2026-12-14 | [`us_powerball.zip`](datasets/us/us_powerball.zip) |
 | **香港六合彩 / Mark Six** | 香港 | 6 主 + 1 辅（1–49 / 1–49） | 3461 | 2002-01-03 → 2026-12-15 | [`hk_mark_six.zip`](datasets/hk/hk_mark_six.zip) |
@@ -65,7 +65,7 @@
 | **威力彩 / Super Lotto** | 台湾 | 6 主 + 1 辅（1–38 / 1–8） | 1200 | 2015-05-28 → 2026-12-14 | [`tw_super_lotto.zip`](datasets/tw/tw_super_lotto.zip) |
 | **大乐透 / Lotto 649** | 台湾 | 6 主 + 1 辅（1–49 / 1–49） | 1200 | 2016-05-17 → 2026-12-15 | [`tw_lotto_649.zip`](datasets/tw/tw_lotto_649.zip) |
 
-> 上表由脚本根据 `datasets/manifest.json` 自动生成（更新于 2026-12-16）；数据每日更新，随时回来下载最新版本即可。
+> 上表由脚本根据 `datasets/manifest.json` 自动生成（更新于 2026-12-17）；数据每日更新，随时回来下载最新版本即可。
 <!-- DATASETS_TABLE_END -->
 
 ### 下载并上传到网站训练
