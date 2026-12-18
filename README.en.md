@@ -28,23 +28,23 @@
 
 **AI-Spinach Lab** is a general-purpose sequence-model experimentation platform that runs in your browser. No installation is required and your data stays local: open the website to train **LSTM** and **Transformer** models, inspect loss curves, and run prediction and backtest evaluation.
 
-It is not limited to lottery data. It is built for any data that evolves over time or order:
+It is built for any data that changes over time or order:
 
-- Lottery / number sets
-- Stock price and factor sequences
-- Cryptocurrency price-volume sequences
-- Football match sequences
+- Lottery
+- Stock market data
+- Cryptocurrency
+- Football matches
 - Generic univariate / multivariate time series
 - Custom CSV / JSON datasets
 
 Live product: [**www.ai-spinachlab.com**](https://www.ai-spinachlab.com)
 
-- Pure browser-side training powered by TensorFlow.js + WebGL using your local GPU
-- Built-in LSTM and Transformer models with one-click comparison
+- Pure browser-side training using your local GPU
+- Built-in LSTM and Transformer models with one-click switching
 - Visual evaluation: loss curves, error metrics, probability distributions, and backtest reports
 - Regression, direction prediction, multi-step forecasting, and number / price prediction
 - Upload custom CSV / JSON datasets with automatic data-structure detection
-- **Pro includes all built-in historical lottery datasets, more stock / crypto assets, and full history**
+- **Pro includes built-in lottery / stock / crypto datasets**
 - **Geek (coming soon)**: a future local MCP service that connects data, training, prediction, and backtests to your AI Agent
 - Chinese / English bilingual interface
 
@@ -52,8 +52,8 @@ Live product: [**www.ai-spinachlab.com**](https://www.ai-spinachlab.com)
 
 | Type | Description |
 | --- | --- |
-| Lottery / number sets | 16 built-in lottery games plus custom number sets, main/bonus sequences, position-based evaluation, and variable-length sequences |
-| Football | Match result / score prediction modeled from recent team sequences |
+| Lottery / number sets | 12 built-in lottery games, also supports custom data upload |
+| Football | Match result / score prediction based on recent team sequences |
 | Stocks | A-share and US market data with OHLCV, market benchmark factors, feature importance, and rolling evaluation |
 | Crypto | Binance Vision USDT spot pairs with Yahoo Finance fallback; optional funding-rate and Fear & Greed features |
 | Generic time series | Univariate / multivariate numeric series with regression or direction targets, multi-step forecasting, and target channel selection |
